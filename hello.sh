@@ -2,7 +2,7 @@
 
 if [ $# == 1 ]
 then
-        echo hello "$1"
+        echo bonjour pussycat  "$1"
 else
         echo need name as param
 fi
